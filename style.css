@@ -3,4 +3,12 @@
 @media(max-width:620px){header{height:62px}.brand{font-size:18px}.brand i{padding:6px}#mode{padding:6px 10px}.hero{border-radius:18px}.art{inset:0;background-position:50% 60%;mask-image:linear-gradient(180deg,transparent 0%,#000 56%);top:25%}.copy{padding:20px 19px 43vw}.copy strong{font-size:12px}h1{font-size:32px;margin:3px 0 6px}.tags{margin-top:10px}.tags span{font-size:13px;padding:4px 9px}.panel{padding:18px 15px}h2{font-size:22px}.entry{grid-template-columns:47px 11px 1fr;gap:9px}.entry time{font-size:15px}.event h3{font-size:17px}nav button{flex-direction:column;font-size:14px;gap:3px}.family .day{padding:14px;gap:10px}.family .day b{font-size:18px}.family .day small{font-size:15px}.total{font-size:19px}}
 @media print{nav,header,.tools,footer,.days,#toast{display:none}.grid,.duo{display:block}.panel,.entry{break-inside:avoid}.copy{padding:10px}.art{display:none}}
 @media(min-width:801px){.art{left:40%;mask-image:linear-gradient(90deg,transparent,#000 24%)}.copy{padding-block:70px}}
-.switcher{display:flex;gap:10px;margin-top:18px}.switcher a{border:1px solid #dce6e9;background:white;padding:12px 18px;border-radius:14px;flex:1}.switcher small{display:block}.switcher .active{background:#e2f5f3;border-color:#007078;color:#02656a}.switcher .active small{color:#285e62}@media(max-width:630px){.switcher a{padding:10px;font-size:14px}.switcher small{font-size:13px}}
+
+@media(max-width:800px){.days{grid-template-columns:repeat(3,1fr)}}
+.intro{margin:18px 0 4px;display:flex;gap:8px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.intro b{color:#006970;font-size:18px}
+.day{width:100%}
+.panel,.event,.grid>*{min-width:0}
+.money{width:110px;height:36px;text-align:right;border:1px solid #cadde0;border-radius:8px;padding:4px}
+.family .day{cursor:default}
+@media(max-width:420px){.tags{flex-wrap:wrap}.copy p{font-size:15px}.tags span{font-size:12px}.intro b{font-size:16px}}
